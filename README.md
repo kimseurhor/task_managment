@@ -35,7 +35,7 @@ psql -U postgres -h localhost
 ### Create the database
 
 ```bash
-CREATE DATABASE shop_db;
+CREATE DATABASE db_name;
 ```
 
 ### Run database migrations
