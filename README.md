@@ -8,7 +8,7 @@ A modern e-commerce platform built with TanStack Start.
 
 ```bash
 git clone https://github.com/kimseurhor/task_managment.git
-cd stackshop-app
+cd task_managment
 ```
 
 ### Install dependencies
